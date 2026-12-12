@@ -1,0 +1,10 @@
+"Metric","Value","Baseline"
+"Overall_Accuracy",0.407484407484408,0.333333333333333
+"Balanced_Accuracy",0.438329409155174,0.166666666666667
+"Rows_Dropped",117,NA
+"Recall_Brom",0.410404624277457,NA
+"Recall_Ahr",0.395833333333333,NA
+"Recall_Swid",0.258064516129032,NA
+"Recall_Feder",0.379310344827586,NA
+"Recall_Ham",0.386363636363636,NA
+"Recall_Hav",0.8,NA

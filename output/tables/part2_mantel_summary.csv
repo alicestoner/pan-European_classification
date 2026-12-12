@@ -1,0 +1,5 @@
+"Test","Statistic","P_Value"
+"Mantel_Shape_Geo",0.303872017359945,0.095
+"Mantel_Shape_Group",-0.0707828285587194,0.794
+"Partial_Shape_Geo_Given_Group",0.29626710835941,0.093
+"Partial_Shape_Group_Given_Geo",-0.00266332379357327,0.548

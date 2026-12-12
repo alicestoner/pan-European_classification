@@ -1,0 +1,116 @@
+{
+  "time_range": "~11,500-10,000 cal BP (Late Younger Dryas to Preboreal; possibly extending to early Boreal ~9,500 cal BP) [uncertain]",
+  "geographic_distribution": "Core area: Poland (Masovia, Vistula basin), Lithuania, Latvia, Belarus, northwest Russia (Smolensk/Moscow regions), northern Ukraine. Isolated finds in Czechia, eastern Germany, Crimea. Distributed along Vistula, Neman, Pripyat, and Dnieper drainage basins.",
+  "key_sites": [
+    "Świdry Wielkie (type site, Otwock, Poland)",
+    "Całowanie (multilayered, 6 Swiderian layers, Poland)",
+    "Witów (stratified sequence, Poland)",
+    "Kabeliai-2C (Lithuania, radiocarbon dated)",
+    "Kraków-Bieżanów 11, 15, 20, 30 (rescue excavations, Poland)",
+    "Sulejówek 4, 6 (hunting camps, Poland)",
+    "Lubrza 10 (Federmesser/Swiderian, western Poland)",
+    "Pasieniai-1 (transitional Swiderian-Kunda, Lithuania)",
+    "Mergežeris-3, Sudota-2 (early Swiderian, Lithuania)",
+    "Rydno (ochre mining + Swiderian, Poland)",
+    "Suchodółka 3, Żuławka 13, Cichmiana 2 (Poland)",
+    "Kochlewo, Krzeczów, Troniny (reference assemblages, Poland)",
+    "Bitjon, Rėkučiai, Eiguliai, Bratoniškės, Puvočiai (Lithuania/Belarus)"
+  ],
+  "chronozone": "Younger Dryas (GS-1 / Dryas III) to Preboreal; possibly early Boreal [uncertain]",
+  "diagnostic_armatures": [
+    "Willow-leaf shaped tanged points (Swiderian points) with flat ventral retouch forming the tang",
+    "Leaf-shaped points without distinct tangs (later phase, flat ventral retouch on base)",
+    "Geometric trapezoidal bladelets (predetermining blades with trapezoidal outline)",
+    "Double-angled points (Polish terminology)",
+    "Ahrensburgian-type points (occasional, in early/mixed assemblages)"
+  ],
+  "domestic_tools": [
+    "Endscrapers on blades (long, oblong, later becoming elongated)",
+    "Burins: dihedral on break, retouched with diagonal blade, single angle (late), on truncation",
+    "Combined tools: endscraper-burin combinations",
+    "Perforators/borers on blades",
+    "Retouched blades and flakes",
+    "Axes/adzes (perforated antler axes also known)",
+    "Special purpose tools (knives, truncated pieces)"
+  ],
+  "retouch_techniques": [
+    "Flat ventral retouch on tang/base (diagnostic)",
+    "Abrupt/steep marginal retouch for tang formation (early phase)",
+    "Fine linear/punctiform butt preparation with abrasion",
+    "Marginal retouch on tool edges",
+    "Microburin technique (rare, late/transitional)",
+    "Bifacial retouch (rare, on some blades/points)"
+  ],
+  "raw_material_economy": "Complex multi-tiered system: (1) Local/semi-local resources dominate (Jurassic flint in S Poland; Cretaceous/Baltic flint in NE Poland/Lithuania/Belarus; erratic flint from moraines). (2) Long-distance procurement/exchange of chocolate flint (Holy Cross Mts, central Poland) transported up to 600-700 km northwards along Vistula River; found at >50% of 700+ Swiderian sites. (3) Radiolarite from Carpathians (Pieniny/Transdanubian) transported 80-350 km. (4) Spatial separation of chaîne opératoire: extraction quarries/pre-core workshops near sources → core/blade workshops at intermediate distances (100-250 km) → domestic camps with finished tools. (5) NE province shows self-sufficient local flint use; central Poland shows specialized workshop organization. Chocolate flint blanks larger and more standardized than local materials.",
+  "core_technology": "Predominantly double-platform (opposed) prismatic cores with advanced pre-core preparation; single-platform cores present but minor. Late phase introduces conical/cylindrical pressure cores for microblades. Cores intensively prepared (crested blades, core tablets, ridge formation, platform faceting). Standardized core lengths; discarded when below threshold. Bidirectional exploitation from opposite platforms produces straight-profile blades with trapezoidal cross-section. Platform angles 60-80°. Core maintenance includes platform rejuvenation, core tablets, overshoot blades.",
+  "blank_production": "Predetermined blades from double-platform cores: slender, regular, straight profile, wedge-shaped/trapezoidal cross-section, bidirectional dorsal negatives, feathered distal ends. Stadial knapping produces predetermined blades (tool blanks) and predetermining blades (core preparation) including distinctive trapezoidal bladelets. Soft hammerstone/antler percussion produces linear/punctiform butts, small diffuse bulbs. Pressure technique for microblades (cone/pencil cores) in late phase. Blades average 50-55 mm length in reference assemblages. High standardization in core areas; less regular where raw material quality poor.",
+  "platform_preparation": [
+    "Facetted platforms (multiple facets)",
+    "Linear/punctiform butts with trimming and abrasion",
+    "Single-blow platform formation on front surface",
+    "Platform correction/rejuvenation during exploitation",
+    "Dihedral platforms (less common)"
+  ],
+  "core_preparation": [
+    "Crested blades (lames à crête) for front surface initialization",
+    "Core tablets (tablettes de nucléus) for platform rejuvenation",
+    "Overshoot blades (lames débordantes) for convexity maintenance",
+    "Intensive back/side/front surface shaping (pre-core stage)",
+    "Ridge formation on core back (single or double-sided)",
+    "Cone-like shaping for pressure cores (late phase)"
+  ],
+  "faunal_associations": [
+    "Reindeer (Rangifer tarandus) - principal game, specialized hunting",
+    "Horse (Equus ferus) - probable",
+    "Bison (Bison priscus) - probable",
+    "Moose/elk (Alces alces) - possible",
+    "Reindeer antler tools (axes, points) found at sites"
+  ],
+  "mobility_patterns": "Highly mobile hunter-gatherers with seasonal residential mobility following reindeer herds (northward in summer, southward in winter). Long-distance raw material transport (chocolate flint 600+ km) indicates extensive territory or exchange networks. Logistical organization: specialized task groups for flint procurement (pre-core/core workshops) separate from domestic camps. Settlement pattern: sites on dunes, cover sands, river terrace edges in periglacial plains. Vistula River as major communication corridor. Seasonal aggregation at resource-rich locations (e.g., Kraków-Bieżanów). Some evidence for multi-seasonal base camps (Całowanie).",
+  "site_types": [
+    "Base camps / habitation sites (kshemenitsas - dense artefact concentrations)",
+    "Hunting camps (short-term, e.g., Sulejówek, Pabartoniai-1)",
+    "Pre-core workshops at raw material extraction zones",
+    "Core/blade workshops at intermediate distances from sources",
+    "Kill/butchery sites",
+    "Raw material extraction quarries (chocolate flint: 17 known extraction points)",
+    "Activity zones (low-density artefact scatters around main concentrations)"
+  ],
+  "preceding_culture": "Bromme culture (Late Allerød) in the east; Ahrensburgian in the west; Federmesser groups in forest zones; Late Brommean transforms into Swiderian at Younger Dryas onset",
+  "following_culture": "Kunda culture (Baltic: Estonia, Latvia, Lithuania, NW Russia); Komornica culture (Poland, Duvensee-Komornica complex); Maglemosian/Duvensee complex (western N European Plain); post-Swiderian/Ełk-Nowodworce groups (conservative late Swiderian)",
+  "transitional_forms": [
+    "Pasieniai-1 type sites (Swiderian-Kunda transition, Lithuania)",
+    "Post-Swiderian / transitional Kunda assemblages (unipolar cores, tightened tangs)",
+    "Ełk-Nowodworce group (late conservative Swiderian using erratic flint, NE Poland/Lithuania)",
+    "Wojnowo group / Ahrensburgian-Swiderian mixed assemblages (western Poland)",
+    "Pulli-type points (possible northern/eastern influence, distinct from Swiderian)"
+  ],
+  "taxonomic_issues": "Also termed 'Masovian cycle' (encompassing Swiderian + Ahrensburgian). Debate whether Swiderian evolves into Kunda/Pulli (continuity) or is replaced by northern groups (Pulli has NE origin). 'Tanged Point Technocomplex' (TPT) used as umbrella term. Splitter/lumper issues: multiple regional facies identified (Kraków facies, NE province, Ukrainian Polissya). Late Swiderian vs. post-Swiderian vs. early Kunda distinction unclear; some 'transitional' assemblages may represent Swiderians adopting unipolar technology. Taxonomic units may not reflect ethnolinguistic groups. Zonhoven microliths absent (distinguishes from Ahrensburgian).",
+  "primary_references": [
+    "Krukowski S. 1920-1948: Discovery and early publications on Świdry Wielkie, chocolate flint",
+    "Sawicki L. 1935: First Swiderian periodization (3 phases)",
+    "Schild R. 1975, 1976, 1984, 1999: Całowanie excavations, chocolate flint economy, Masovian cycle",
+    "Sulgostowska Z. 1989: Prahistoria międzyrzecza Wisły, Niemna i Dniestru (major synthesis)",
+    "Zalizniak L.L. 1989, 1999: Swiderian in Ukrainian Polissya, Western Eastern Europe",
+    "Kozłowski S.K. 1999: Tanged point cultures synthesis",
+    "Ginter B. 1974, 1984: Flint technology, Jurassic flint workshops",
+    "Chmielewski W. et al. 1975: Early radiocarbon chronology",
+    "Taute W. 1968: Tanged Point Technocomplex concept"
+  ],
+  "recent_studies": [
+    "Gudaitienė G., Šapolaitė J., Ežerinskis Ž. 2019/2021: 'The Last Swiderians in Lithuania' (AMS dates, Boreal possibility)",
+    "Stefański D., Wilczyński J. 2012: Extralocal raw materials at Kraków-Bieżanów (chocolate flint, radiolarite)",
+    "Stefański D. et al. 2019: Swiderian lithic assemblages from Poland (typology, technology, use-wear)",
+    "Stupak D. 2019/2020: Chipped flint technologies in Swiderian complexes of Ukrainian Polissya",
+    "Dziewanowski et al. 2024: Biographies of Swiderian blades (refitting, blade life-histories)",
+    "Burdukiewicz J.M. 2011: Younger Dryas hunter-gatherer reactions in Baltic regions",
+    "Kabaciński J. et al. 2020: 'The Dawn of the Mesolithic on the Plains of Poland' (transition)",
+    "Wilczyński J. et al. 2020: Lubrza 10 spatial analysis (Federmesser/Swiderian camps)",
+    "Sulejówek 4 analyses 2021: Hunting camp, chocolate flint import",
+    "Pabartoniai 1 recent excavations: Late Swiderian/Mesolithic interface"
+  ],
+  "uncertain": [
+    "time_range",
+    "chronozone"
+  ]
+}

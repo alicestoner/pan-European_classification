@@ -1,0 +1,98 @@
+fields:
+  "Basic Info":
+    - name: "time_range"
+      description: "Chronological range in cal BP (e.g., 12,000-10,800 cal BP)"
+      type: "string"
+      required: true
+    - name: "geographic_distribution"
+      description: "Core regions and extent of distribution (countries, regions, key sites)"
+      type: "string"
+      required: true
+    - name: "key_sites"
+      description: "Major type sites and well-studied assemblages"
+      type: "list"
+      required: true
+    - name: "chronozone"
+      description: "Climate chronozone association (e.g., Allerød, Younger Dryas, Preboreal)"
+      type: "string"
+      required: true
+
+  "Diagnostic Toolkit":
+    - name: "diagnostic_armatures"
+      description: "Diagnostic projectile/armature types (e.g., small tanged points, geometric trapezoids, backed bladelets)"
+      type: "list"
+      required: true
+    - name: "domestic_tools"
+      description: "Domestic tool types (endscrapers, burins, borers, knives, etc.)"
+      type: "list"
+      required: true
+    - name: "retouch_techniques"
+      description: "Characteristic retouch methods (e.g., microburin, ventral retouch, bifacial retouch)"
+      type: "list"
+      required: false
+    - name: "raw_material_economy"
+      description: "Raw material procurement and transport patterns (local vs. exotic, transport distances)"
+      type: "string"
+      required: true
+
+  "Production Technology":
+    - name: "core_technology"
+      description: "Core reduction strategies (e.g., single-platform, double-platform, bidirectional, blade/bladelet)"
+      type: "string"
+      required: true
+    - name: "blank_production"
+      description: "Blank types produced (blades, bladelets, flakes) and their characteristics"
+      type: "string"
+      required: true
+    - name: "platform_preparation"
+      description: "Platform preparation methods (plain, facetted, dihedral, eperon)"
+      type: "list"
+      required: false
+    - name: "core_preparation"
+      description: "Core preparation techniques (crested blades, core tablets, overshoot blades)"
+      type: "list"
+      required: false
+
+  "Subsistence & Adaptation":
+    - name: "faunal_associations"
+      description: "Key prey species and faunal assemblages (e.g., reindeer, horse, bison)"
+      type: "list"
+      required: false
+    - name: "mobility_patterns"
+      description: "Inferred mobility (residential vs. logistical, territory size, seasonal movements)"
+      type: "string"
+      required: false
+    - name: "site_types"
+      description: "Types of sites (base camps, kill sites, workshops, raw material extraction)"
+      type: "list"
+      required: false
+
+  "Relationships & Evolution":
+    - name: "preceding_culture"
+      description: "Immediately preceding cultural unit in the region"
+      type: "string"
+      required: false
+    - name: "following_culture"
+      description: "Immediately following cultural unit in the region"
+      type: "string"
+      required: false
+    - name: "transitional_forms"
+      description: "Transitional or mixed assemblages noted in literature"
+      type: "list"
+      required: false
+    - name: "taxonomic_issues"
+      description: "Taxonomic debates, splitter/lumper issues, alternative names for this unit"
+      type: "string"
+      required: false
+
+  "Key References":
+    - name: "primary_references"
+      description: "Key defining publications (type site reports, major syntheses)"
+      type: "list"
+      required: true
+    - name: "recent_studies"
+      description: "Important recent studies (last 10 years) with new data or interpretations"
+      type: "list"
+      required: false
+
+uncertain: []

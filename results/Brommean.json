@@ -1,0 +1,120 @@
+{
+  "time_range": "12,500-11,500 cal BP [uncertain]",
+  "geographic_distribution": "Denmark (Zealand, Funen, Jutland), Southern Scandinavia (Scania, Sweden: Segebro, Uppåkra, Vångamossen), Northern Germany (Schleswig-Holstein), Poland (northern/central), Lithuania (south/west), Belarus, and the southern/southeastern Baltic region including now-submerged areas of the Baltic Ice Lake",
+  "key_sites": [
+    "Bromme (type site, western Zealand, Denmark)",
+    "Trollesgave (SE Denmark, well-dated residential site)",
+    "Løvenholm (East Jutland, hunting stand)",
+    "Langa I (Jutland, manufacturing site)",
+    "Segebro (near Malmö, Sweden)",
+    "Uppåkra (Scania, Sweden)",
+    "Vångamossen (Lake Finja, Scania, Sweden)",
+    "Fensmark (Denmark, flintworking site)",
+    "Ommels Hoved (Funen, possible kill site)",
+    "Engkrogen, Smedemosen, Stokbjerg, Knudshoved (Zealand, Denmark)",
+    "Bro, Ejby bog (Funen, Denmark)",
+    "Sevind (Jutland, Denmark)",
+    "Titnas-1C, Maskauka-6, Mitriškės-5n, Vilnius-2, Ežerynai, Mergežeris-8, Žuvintai-1 (Lithuania)",
+    "Podol III/1, Podol III/2 (Valdai Upland, Russia)"
+  ],
+  "chronozone": "Late Allerød (GI-1a) to early Younger Dryas (GS-1 / Dryas III)",
+  "diagnostic_armatures": [
+    "Large tanged points (Lyngby points / Bromme points) on rough blades and flake-blades",
+    "Massive tanged points (>55 mm length, >17 mm width)",
+    "Smaller tanged points (<55 mm length, <17 mm width) transitional to Ahrensburgian",
+    "Tanged points with broad tangs (>1 cm) shaped by steep ventral retouch",
+    "Oblique retouch at pointed tip"
+  ],
+  "domestic_tools": [
+    "Endscrapers (on blades/flakes, various forms including double endscrapers, carinated, nosed)",
+    "Burins (dihedral, on fractures, transverse, combined burin-scrapers, multifaceted)",
+    "Awls/sticklar (including zinken-shaped forms)",
+    "Side-scrapers (simple elongated forms with abrupt dorsal retouch)",
+    "Borers/perforators",
+    "Axes on flakes",
+    "Knives (utilized blades/flakes)",
+    "Utilized flakes with use-wear"
+  ],
+  "retouch_techniques": [
+    "Hard hammer percussion (exclusive knapping method)",
+    "Steep/rough retouch on ventral face for tang formation",
+    "Oblique retouch at point tip",
+    "Abrupt dorsal retouch for scrapers",
+    "Coarse percussion retouch (no microburin technique, no pressure flaking)",
+    "Platform preparation by abrasion",
+    "Flat flaked striking platforms with crushing and percussion scars"
+  ],
+  "raw_material_economy": "Local ice-transported flint nodules from glacial deposits (Danish/Baltic erratic flint), homogeneous and translucent, prioritized for quality and availability; heavy consumption of raw material reflecting simple, fast but uneconomical flint processing; rare use of frost-shattered pieces for expedient production; local raw material use documented across all sites including Lithuania and Valdai Upland; no evidence of long-distance transport or exotic materials",
+  "core_technology": "Unipolar (single-platform) conical cores dominant; subcylindrical bipolar (double-platform) cores also present; cores roughly conical with less than half the perimeter retaining original nodule surface; simple, fast but uneconomical flint processing; striking platforms at 80° angle; hard hammer percussion exclusively with hammerstones (300-800 g); no carinated blade method (only partial monofacial trimming at distal end)",
+  "blank_production": "Heavy and irregular blades/blade-like flakes (length 1.5-2x width); large heavy blades up to 15 cm long, thick polygonal/triangular cross-section; narrow blades 4-12 cm often naturally pointed; microblades associated with knapping areas; thick massive blades (width 2-3 cm, thickness 0.5-1.5 cm, length 8-10 cm) with pronounced bulbs diagnostic of hard hammer; flakes represent ~68% of assemblages; blanks show linear striking platforms with bulb scars",
+  "platform_preparation": [
+    "Flat flaked striking platforms",
+    "Heavy trimming of platform edges",
+    "Platform preparation by abrasion",
+    "Linear striking platforms with crushing and curved percussion scars",
+    "Platform rejuvenation via transverse blade detachment (core tablets)"
+  ],
+  "core_preparation": [
+    "Crested blades (documented at Podol sites)",
+    "Core tablets (transverse blade detachment for platform change)",
+    "Platform rejuvenation flakes",
+    "Initial large removals taking up to half core weight",
+    "Partial monofacial trimming at distal end (no full carination)"
+  ],
+  "faunal_associations": [
+    "Reindeer (Rangifer tarandus) - primary prey",
+    "Elk/Moose (Alces alces)",
+    "Wolverine (Gulo gulo)",
+    "Beaver (Castor fiber)",
+    "Horse (Equus caballus)",
+    "Pike (Esox lucius)",
+    "Swan (Cygnus sp.)",
+    "Fish-hooks in Allerød layers indicate fishing"
+  ],
+  "mobility_patterns": "High residential mobility tracking migratory reindeer herds across open park tundra; small family-sized groups (nuclear families) operating within fission-fusion social structure; seasonal mobility along low-lying valleys and watercourses; groups aggregated during predictable resource concentrations (reindeer migrations) and dispersed into independent family units during dispersed game seasons; flexible responses to resource availability without fixed territories; estimated regional populations of ~400 individuals in self-sufficient units",
+  "site_types": [
+    "Base camps (multi-activity, near major freshwater bodies, rich in knapping debris, scrapers/burins dominant, residential family settlements)",
+    "Hunting stands (elevated positions with long views, tanged points with impact damage, tang fragments, specialized task groups)",
+    "Kill sites (large numbers of tanged points and blades, near migration paths, communal hunting)",
+    "Quarry/workshop sites (high laminar index, abundant waste products, few tools, flint knapping focus)",
+    "Transit camps (temporary, mixed activities)"
+  ],
+  "preceding_culture": "Federmesser culture (Arch-backed Point Technocomplex) / late Hamburgian Havelte stage",
+  "following_culture": "Ahrensburgian culture, Swiderian culture",
+  "transitional_forms": [
+    "Federmesser/Bromme mixed assemblages (Hasselø Tværvej, Løvenholm, Stoksbjerg Vest)",
+    "Smaller Lyngby points as transitional to Ahrensburgian tanged points",
+    "Bromme-Segebro group (Schleswig-Holstein/Denmark border)",
+    "Baltic Magdalenian/Vilnius Group (Lithuania, combines Bromme and Ahrensburgian elements)",
+    "Podolian culture (Upper Volga, reflects Bromme/Lyngby migration into eastern Europe)",
+    "Perstunian (NE Poland/S Lithuania, contemporaneous with Bromme)"
+  ],
+  "taxonomic_issues": "Bromme vs. Lyngby terminology debate (Lyngby originally separate culture, now subsumed into Bromme complex); Brommean vs. Bromme culture naming; validity of large tanged points as cultural markers questioned by geometric morphometrics (Serwatka & Riede 2016) showing no regional/chronological patterning; numerous eastern European 'Bromme-like' cultures (Baltic Magdalenian, Grensk, Krasnosillya, Perstunian, Podolian, Wolkushian, Vyshegorian) with ambiguous distinguishing criteria; splitter vs. lumper debate regarding cultural taxonomy; some researchers argue Bromme culture not a valid culture-historical unit (Riede, Kobusiewicz); co-occurrence of arch-backed points and large tanged points challenges typological automatism",
+  "primary_references": [
+    "Mathiassen 1946 - Bromme type site publication",
+    "Fischer 1990a, 1990c, 1991, 2013 - Bromme technology and settlement patterns",
+    "Madsen 1983, 1992, 1996 - East Jutland sites and flint technology",
+    "Taute 1968 - Typology of Lyngby/Bromme points",
+    "Riede 2009, 2014 - Chronology and weapon systems",
+    "Brinch Petersen 2009 - Danish Late Glacial chronology",
+    "Sinitsyna 2002 - Eastern European Bromme/Lyngby variants",
+    "Kozłowski & Kozłowski 1975 - Polish tanged point complexes",
+    "Johansen 2000, Eriksen 2002 - Bromme settlement interpretation",
+    "Skaarup 1974 - Organic implements"
+  ],
+  "recent_studies": [
+    "Donahue & Fischer 2015 (J Archaeol Sci) - Trollesgave microwear, family occupation",
+    "Fischer et al. 2013 (Quat Int) - Trollesgave dating, Allerød/GS-1 correlation",
+    "Serwatka & Riede 2016 (J Archaeol Sci Rep) - 2D geometric morphometrics of large tanged points",
+    "Ivanovaitė et al. 2020 - Critical review of Terminal Pleistocene technocomplexes",
+    "Sauer & Riede 2018, 2019 - Source-critical interrogation of cultural units",
+    "Hussain et al. 2024 - Variable tool use (knives vs. projectiles) in Federmesser/Bromme context",
+    "Libera 2024 - New Lyngby-type points in Vistula-Bug-San interfluve, Poland",
+    "Bielińska-Majewska 2022 (Anthropologie) - Tanged point diversity in Toruń Basin, Poland",
+    "Dev et al. 2020 (Eur J Archaeol) - 'All these Fantastic Cultures?' research history and regionalization",
+    "Riede et al. 2023 - Miniature weapons and play objects in Brommean context"
+  ],
+  "uncertain": [
+    "time_range"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "time_range": "12,900–11,700 cal BP (Younger Dryas; GS-1), with possible early phase at Allerød/Younger Dryas transition (~12,850 cal BP) and terminal Epi-Ahrensburgian phase extending into early Preboreal (~11,700–11,000 cal BP) [uncertain]",
+  "geographic_distribution": "North European Plain: northern Germany (Schleswig-Holstein, Lower Saxony, Mecklenburg-Vorpommern, Brandenburg), Denmark (Jutland, Danish Isles), southern Scandinavia (southern Sweden, southern Norway), western Poland, Belgium, Netherlands (southern coversand areas), and submerged Doggerland/North Sea lowlands. Westernmost expression of the Tanged Point Complex (Stielspitzengruppen).",
+  "key_sites": [
+    "Stellmoor (Upper Layer) — Ahrensburg tunnel valley, Schleswig-Holstein, Germany; type site; waterlogged kettle-hole with >100 pine arrow shafts, 36 Lyngby antler axes, >1,075 reindeer individuals; autumn/spring reindeer migration intercept camp",
+    "Meiendorf — Ahrensburg tunnel valley, Schleswig-Holstein, Germany; type site; early Ahrensburgian layer with tanged points, reindeer remains",
+    "Alt Duvenstedt LA 121 — Schleswig-Holstein, Germany; one of the oldest and best-documented Ahrensburgian contexts; blade technology on single/dual-platform and conical cores; high-quality Senonian flint",
+    "Hohler Stein (Callenhardt) — Westphalian Uplands (Sauerland), Germany; cave site; tanged points, Zonhoven points, perforated reindeer phalanges/teeth",
+    "Geldrop & Vessem — North Brabant coversand ridges, Netherlands; open-air sites; tanged points, Zonhoven points, hearth clusters, ochre concentrations",
+    "Remouchamps Cave — Ardennes (Amblève Valley), Belgium; cave site; tanged points, Zonhoven microliths, incised bone plaque, perforated fossil shells, human remains (Mesolithic burial)",
+    "Kartstein (Northern Eifel) — Rhineland, Germany; travertine rock shelter; small tanged points, burins, reindeer seasonal camp in migration corridor",
+    "Zonhoven-Molenheide — Belgian Limburg, Belgium; type site for Zonhoven points; Ahrensburgian tanged points, numerous endscrapers and burins",
+    "Sølbjerg I — Eastern Denmark; Ahrensburgian site on reindeer migration route",
+    "Hintersee 24 — Vorpommern-Greifswald, Germany; possible early Ahrensburgian site",
+    "Rubha Port an t-Seilich — Isle of Islay, western Scotland; Ahrensburgian-style artefacts, evidence for northward expansion"
+  ],
+  "chronozone": "Younger Dryas (Greenland Stadial 1, ~12,850–11,650 cal BP); spans entire Younger Dryas and terminates across rapid warming transition into Preboreal (early Holocene, ~11,700 cal BP). Pollen Zone III (Dryas octopetala zone).",
+  "diagnostic_armatures": [
+    "Ahrensburgian tanged points (Ahrensburger Stielspitzen) — small asymmetrical flint projectile points, 2.0–4.5 cm long, 1–3 g; distinct basal tang formed by steep bilateral direct dorsal retouch (never ventral inverse retouch on tang); oblique truncation of distal bladelet tip creating unretouched razor-sharp lateral cutting barb",
+    "Zonhoven points (Zonhoven-Spitzen) — small obliquely truncated non-geometric microliths; named after Zonhoven site in Belgian Limburg; co-occur with tanged points, increase in frequency during terminal Younger Dryas/Preboreal Epi-Ahrensburgian phase",
+    "Early geometric microliths — isosceles triangles and trapezoids; appear in Epi-Ahrensburgian phase",
+    "Lyngby antler axes/adzes (Lyngby-Beile) — heavy T-shaped percussion axes and adze sleeves (30–40 cm) manufactured from shed/hunted bull reindeer antler beams; brow tine removed, trez/bez tine beveled or socketed as striking blade or socket for stone flake",
+    "Barbed antler harpoon heads — unilaterally and bilaterally barbed"
+  ],
+  "domestic_tools": [
+    "Short thumbnail endscrapers",
+    "Blade endscrapers",
+    "Dihedral burins",
+    "Truncation burins",
+    "Burins on truncation (for groove-and-splinter extraction of reindeer antler blanks)",
+    "Stichel (piercers/awls)",
+    "Retouched blades",
+    "Cutting flakes",
+    "Composite endscraper-burin tools",
+    "Large unretouched blade knives (identified via micro-wear studies)"
+  ],
+  "retouch_techniques": [
+    "Steep bilateral direct dorsal retouch (tang formation on points)",
+    "Oblique truncation retouch (distal tip of points)",
+    "Direct soft-stone percussion for blank production",
+    "Direct antler percussion for blank production",
+    "Ventral retouch absent on tangs (distinguishes from Swiderian flat inverse ventral retouch)",
+    "Microburin technique (present but not systematic; Zonhoven points may use related truncation methods)"
+  ],
+  "raw_material_economy": "High-quality Baltic erratic Cretaceous flint (chalk flint) and Senonian flint; nodules sourced from glacial till/erratics and local chalk outcrops; transport distances typically short (2–10 km from outcrop to site), indicating opportunistic procurement during seasonal movements; some evidence for longer-distance transport of specific flint types (e.g., Red Heligoland flint ~120–140 km); raw material quality carefully selected for laminar blade/bladelet production; cores intensively reduced with careful platform preparation.",
+  "core_technology": "Bipolar (opposed-platform) and single-platform bladelet cores; systematic core preparation with acute angles between reduction surface and two opposing platforms; blade removal by alternating between two opposed platforms; conical/sub-circular cores for sub-circular blade production; core tablets and crested blades used for core rejuvenation and platform maintenance; flat blade/bladelet technology with low longitudinal and transverse convexities (part of Flat Blade and Bladelet Technocomplex/FBT).",
+  "blank_production": "Regular, slender blades and bladelets tailored for composite bow-and-arrow armatures; unidirectional laminar reduction from single-platform cores and bidirectional from opposed-platform cores; bladelets predominate over wider blades; soft-stone and direct antler percussion; careful platform preparation (concave truncations, retouched oblique lateral edges); productivity focused on standardized blanks for tanged points and Zonhoven microliths.",
+  "platform_preparation": [
+    "Plain platforms",
+    "Facetted platforms",
+    "Concave truncation platforms",
+    "Retouched oblique lateral edge platforms",
+    "Dihedral platforms (less common)"
+  ],
+  "core_preparation": [
+    "Crested blades (lames à crête)",
+    "Core tablets (tablettes de nucléus)",
+    "Overshoot blades (lames débordantes)",
+    "Initial nodule shaping to create acute angles between reduction surface and opposing platforms"
+  ],
+  "faunal_associations": [
+    "Reindeer (Rangifer tarandus) — dominant species (>99% of ungulate NISP at Stellmoor; >1,075 individuals); autumn/spring migration intercepts",
+    "Elk (Alces alces) — present at multiple sites (Stellmoor, Wustermark 22, Veddelev Havn); more important in Danish/western Baltic sites",
+    "Horse (Equus ferus) — occasional",
+    "Bison (Bison priscus) — rare",
+    "Wild boar (Sus scrofa) — rare",
+    "Arctic fox (Vulpes lagopus)",
+    "Mountain hare (Lepus timidus)",
+    "Ptarmigan (Lagopus sp.)",
+    "Snowy owl (Bubo scandiacus)",
+    "Alpine chough (Pyrrhocorax graculus)",
+    "European ground squirrel (Spermophilus citellus)",
+    "Lemming (Lemmus sp.)",
+    "Perforated reindeer phalanges and teeth (personal ornaments)"
+  ],
+  "mobility_patterns": "High residential mobility organized around bi-annual reindeer migrations (autumn southward, spring northward); logistical intercept hunting at topographic bottlenecks (tunnel valleys, lake narrows); territory size likely several hundred kilometers following reindeer herds between winter pastures and summer calving grounds; seasonal aggregation at key migration corridors (e.g., Ahrensburg tunnel valley in autumn); possible northward expansion into Scandinavia as ice sheet retreated; coastal/maritime adaptation in Epi-Ahrensburgian/Hensbacka transition.",
+  "site_types": [
+    "Seasonal kill/intercept camps (Stellmoor — autumn reindeer migration)",
+    "Base camps / residential sites (Meiendorf, Remouchamps Cave)",
+    "Workshop/knapping sites (Zonhoven-Molenheide, Geldrop A2)",
+    "Rock shelter/cave occupations (Hohler Stein, Remouchamps, Kartstein)",
+    "Open-air coversand ridge camps (Geldrop, Vessem, Eersel-Panberg)",
+    "Raw material procurement/extraction sites (erratic flint collection from glacial till)"
+  ],
+  "preceding_culture": "Hamburgian (Havelte phase) and Federmesser culture (Arch-Backed Point Complex); Federmesser may represent a brief transitory phase between Hamburgian and Bromme in southern Scandinavia; Ahrensburgian techno-complex may have derived directly from Havelte-stage Hamburgian rather than Bromme.",
+  "following_culture": "Maglemosian culture (early Mesolithic, North European Plain), Duvensee culture (early Mesolithic, northern Germany), Swiderian culture (eastern Poland/Baltic), Fosna-Hensbacka culture (western Scandinavia/Norway coast); Ahrensburgian evolved directly into early Mesolithic complexes across the Preboreal transition.",
+  "transitional_forms": [
+    "Epi-Ahrensburgian (Zonhoven-dominated assemblages; Low Countries, southern Netherlands, Belgium; terminal Younger Dryas to early Preboreal; scarce/absent tanged points, abundant Zonhoven points and geometric microliths)",
+    "Bromme-Ahrensburgian transition (Alt Duvenstedt LA 121 — late Allerød/early Younger Dryas; blade technology with both Bromme-like and Ahrensburgian features)",
+    "Federmesser-Ahrensburgian mixed assemblages (Slotseng, Sølbjerg — contemporaneous late Hamburgian Havelte and Federmesser types)",
+    "Swiderian-Ahrensburgian contact zone (middle Oder region; technological similarities, typological differences in tang retouch)",
+    "Long Blade Industries / Flat Blade and Bladelet Technocomplex (FBT) — technological continuum linking Ahrensburgian with Maglemosian"
+  ],
+  "taxonomic_issues": "Ahrensburgian is part of the Tanged Point Complex (Stielspitzengruppen) alongside Bromme (large tanged spearpoints) and Swiderian (willow-leaf points with ventral inverse retouch on tang). Debate persists over: (1) direct derivation from Havelte Hamburgian vs. Bromme culture; (2) validity of Epi-Ahrensburgian as separate taxonomic unit vs. terminal Ahrensburgian phase; (3) relationship to 'Flat Blade and Bladelet Technocomplex' (FBT) spanning northern Europe; (4) lumper/splitter issues: some authors group Ahrensburgian, Swiderian, and Bromme into higher-order Tanged Point Complex, others separate them; (5) Polish/Lithuanian research traditions use different taxonomic frameworks (Perstunian, Wolkuszian, Pludian); (6) British 'Long Blade Industries' may represent northwestern Ahrensburgian/FBT expression; (7) recent quantitative analyses (Riede et al. 2024) show variable taxonomic coherence and significant inter-observer variation across research traditions.",
+  "primary_references": [
+    "Rust, A. (1943). Die alt- und mittelsteinzeitlichen Funde von Stellmoor. Karl Wachholtz Verlag, Neumünster. [Type site monograph]",
+    "Taute, W. (1968). Die Stielspitzen-Gruppen im nördlichen Europa: Ein Beitrag zur Kenntnis der späten Altsteinzeit. Böhlau, Köln–Graz. [Defining synthesis of Tanged Point Complex]",
+    "Bratlund, B. (1996). Hunting strategies in the Late Glacial of Northern Europe: A survey of the faunal evidence. Journal of World Prehistory 10(1): 1–48.",
+    "Weber, M.-J., Grimm, S.B., & Baales, M. (2011). Between warm and cold: Impact of the Younger Dryas on human behavior in Central Europe. Quaternary International 242(2): 277–301.",
+    "Vermeersch, P.M. (2013). An Ahrensburgian Site at Zonhoven-Molenheide (Belgium). British Archaeological Reports International Series 2471. Oxford: Archaeopress.",
+    "Price, T.D., Meiggs, D., Weber, M.-J., & Pike-Tay, A. (2017). The migration of Late Pleistocene reindeer: isotopic evidence from northern Europe. Archaeological and Anthropological Sciences 9(3): 371–394.",
+    "Crombé, P., Deeben, J., & Van Strydonck, M. (2014). Hunting in a changing environment: the transition from the Younger Dryas to the (Pre)boreal in Belgium and the southern Netherlands. In: Transitions, Ruptures et Continuité en Préhistoire, Vol. 2.",
+    "Mithen, S., Wicks, K., Pirie, A., Riede, F., et al. (2015). A Lateglacial archaeological site in the far north-west of Europe at Rubha Port an t-Seilich, Isle of Islay. Journal of Quaternary Science 30(5): 396–416."
+  ],
+  "recent_studies": [
+    "Crombé, P., Pironneau, C., Robert, P., et al. (2024). Human response to the Younger Dryas along the southern North Sea basin, Northwest Europe. Scientific Reports 14: 18074. [33 new radiocarbon dates from Remouchamps; Bayesian modeling of Ahrensburgian chronology]",
+    "Riede, F., Matzig, D.N., Biard, M., et al. (2024). A quantitative analysis of Final Palaeolithic/earliest Mesolithic cultural taxonomy and evolution in Europe. PLOS ONE 19(3): e0299512. [Pan-European computational analysis of 86 named archaeological cultures; Ahrensburgian taxonomic coherence assessment]",
+    "Mevel, L., Weber, M.J., Berg-Hansen, I.M. (2021). Towards a reconstruction of the techno-economic variability of the Ahrensburgian in Schleswig-Holstein. In: Préhistoire de l'Europe du Nord-ouest, Vol. 2. Amiens. [Core technology, raw material economy, bipolar vs. single-platform variability]",
+    "Sobkowiak-Tabaka, I. (2017). The Ahrensburgian and the Swiderian in the area around the middle Oder River. Quartär 64. [Technological comparison, core reduction similarities]",
+    "Hardy, K., Barlow, N.L.M., Taylor, E., et al. (2025). At the far end of everything: A likely Ahrensburgian presence in the far north of the Isle of Skye, Scotland. Journal of Quaternary Science 40(5): 847–861. [Northwestern range extension]",
+    "Grimm, S.B., et al. (2021). Late Glacial occupation of Northern Germany and adjacent areas: Revisiting the archives. In: The Beef behind all Possible Pasts. Monographien des RGZM. [Site database, radiocarbon synthesis]",
+    "Johansen, L. & Stapert, D. (1997/1998). Two 'Epi-Ahrensburgian' sites in the northern Netherlands: Oudehaske and Gramsbergen. Palaeohistoria 39/40: 1–87. [Epi-Ahrensburgian definition]",
+    "Kasse, C. et al. (2018). Late Glacial and Holocene aeolian deposition and soil formation in relation to the Late Palaeolithic Ahrensburg occupation, site Geldrop-A2. Netherlands Journal of Geosciences 97(1–2): 3–29. [Geoarchaeology, OSL dating]"
+  ],
+  "uncertain": [
+    "time_range",
+    "taxonomic_issues"
+  ]
+}

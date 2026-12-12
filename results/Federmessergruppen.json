@@ -1,0 +1,111 @@
+{
+  "time_range": "14,000-12,000 cal BP (Allerød Interstadial, ~13,800-12,000 cal BP)",
+  "geographic_distribution": "Northern European Plain: Low Countries (Belgium, Netherlands), northern France, northern Germany, southern Denmark, Poland (Tarnowian, Witowian), Lithuania, Britain (Creswellian connection); extending from Atlantic to beyond Bug River",
+  "key_sites": [
+    "Rietberg 1, 2, 5 (Westphalia, Germany) - earliest and latest phases",
+    "Grabow 15 (Northern Germany) - earliest Federmessergruppen, amber processing",
+    "Slotseng b and e (Denmark) - high concentration of backed points and Wehlen scrapers",
+    "Niederbieber (Central Rhineland, Germany) - settlement system with base camps",
+    "Lommel-Maatheide (Campine, Belgium) - vast site with numerous concentrations",
+    "Lubrza (Łagów Lake District, Poland) - rescue excavation",
+    "Klein Nordende CR, Weitsche, Alt Duvenstedt LA 120 (Northern Germany)",
+    "Salzkotten-Thüle (Westphalia, Germany) - latest phase",
+    "Borneck-Ost (Ahrensburg tunnel valley, Germany)",
+    "Hangest-sur-Somme III (northern France) - oldest phase"
+  ],
+  "chronozone": "Allerød Interstadial (Greenland Interstadial 1a, ~13,800-12,000 cal BP)",
+  "diagnostic_armatures": [
+    "Curved backed points (Federmesser/pen-knife points) - eponymous type",
+    "Straight backed points",
+    "Angle-backed points",
+    "Backed bladelets",
+    "Large trapezes",
+    "Obliquely blunted blades",
+    "Tanged points (in some regional variants)",
+    "Shouldered points (in some regional variants)"
+  ],
+  "domestic_tools": [
+    "End scrapers (short, on blades/flakes)",
+    "Wehlen-type scrapers (tanged scrapers)",
+    "Thumbnail scrapers",
+    "Burins (dihedral, on truncation, multiple variants)",
+    "Borers/awls",
+    "Knives (backed blades)",
+    "Truncated blades",
+    "Retouched flakes and blades"
+  ],
+  "retouch_techniques": [
+    "Backing retouch (direct, semi-abrupt to abrupt) creating curved/straight/angled backs",
+    "Microburin technique (for bladelet segmentation)",
+    "Ventral retouch on backed pieces",
+    "Truncation retouch",
+    "Scaling retouch on scrapers"
+  ],
+  "raw_material_economy": "Primarily local flint/chert procurement (erratic flint from glacial deposits, Tertiary flint); transport distances typically local to regional (10-50 km); exotic flints documented up to 80-120 km (Meuse drainage, Saalian moraines); amber collected and processed locally at some sites (Grabow); high proportion of local raw material with occasional long-distance exchange",
+  "core_technology": "Single-platform blade/bladelet cores dominate; double-platform and changed-orientation cores less frequent; simple core preparation; wide-faced bladelet cores on flake blanks; carinated/crested bladelet cores; expedient flake cores for domestic tools",
+  "blank_production": "Blades and bladelets from single-platform cores; flakes from simple cores; thin, regular blades with parallel edges and tapered extremities; bladelets often produced via microburin technique; two-platform alternating reduction for thin bladelets",
+  "platform_preparation": [
+    "Plain platforms (dominant) [uncertain]",
+    "Facetted platforms (occasional, for platform isolation) [uncertain]"
+  ],
+  "core_preparation": [
+    "Crested/neocrested blades (for core face initialization) [uncertain]",
+    "Core tablets (for platform rejuvenation) [uncertain]",
+    "Overshoot/preparatory blades (for convexity management) [uncertain]"
+  ],
+  "faunal_associations": [
+    "Wild horse (Equus ferus) - dominant in many assemblages [uncertain]",
+    "Reindeer (Rangifer tarandus) [uncertain]",
+    "Red deer (Cervus elaphus) [uncertain]",
+    "Bison (Bison priscus) [uncertain]",
+    "Wild ass (Equus hydruntinus) [uncertain]",
+    "Elk/Moose (Alces alces) - in more forested areas [uncertain]",
+    "Aurochs (Bos primigenius) [uncertain]"
+  ],
+  "mobility_patterns": "High residential mobility with short-term settlements in river valleys and lowlands; 'home range' system with base camps occupied for longer periods (e.g., Kettig, Niederbieber) and single-activity hunting/logistical camps; seasonal movements tracking Allerød woodland/parkland resources; amber collection at specific locations (Grabow) [uncertain]",
+  "site_types": [
+    "Base camps / residential camps (extended, organized, e.g., Niederbieber, Rietberg) [uncertain]",
+    "Hunting camps / kill sites (single-activity, brief occupation) [uncertain]",
+    "Workshops / raw material extraction sites (flint knapping, amber processing) [uncertain]",
+    "Specialized activity sites (e.g., amber working at Grabow) [uncertain]"
+  ],
+  "preceding_culture": "Hamburgian (Havelte Group) in the north; Late Magdalenian in the south/west; local development from Late Magdalenian in western Europe",
+  "following_culture": "Ahrensburgian (after ~12,800 cal BP / Younger Dryas onset); Tjongerian in Low Countries; Bromme in southern Scandinavia (partial overlap/contemporaneity); Swiderian in the east",
+  "transitional_forms": [
+    "Late Federmesser / Late Azilian (short straight blanks, curve-backed points) [uncertain]",
+    "Tarnowian and Witowian (Polish variants with specific point morphologies) [uncertain]",
+    "Havelte Group / Federmesser transition (northern Germany/Denmark) [uncertain]",
+    "Federmesser-Azilian interface (western Europe) [uncertain]",
+    "Federmesser-Bromme overlap (southern Scandinavia) [uncertain]"
+  ],
+  "taxonomic_issues": "Umbrella term 'Federmessergruppen' encompasses multiple regional variants (Federmesser, Tarnowian, Witowian, Tjongerian, Creswellian-related); debate over 'Arch-Backed Point (ABP) complex' vs. 'Federmessergruppen' vs. 'Azilian' as taxonomic units; splitter vs. lumper approaches: some define distinct cultures (Tarnowian, Witowian), others treat as regional facies of ABP technocomplex; relationship to Azilian (Franco-Cantabrian) contested - some see as single technocomplex, others as distinct; linear evolution model (Magdalenian -> Federmesser -> Ahrensburgian) questioned; chronological overlap with Bromme in Scandinavia creates 'Bromme problem'",
+  "primary_references": [
+    "Schmidt, R.R. (1912). Die diluviale Vorzeit Deutschlands. Schweizerbart. (Original Federmesser definition)",
+    "Richter, J. (2012). Rietberg und Salzkotten-Thüle. Anfang und Ende der Federmessergruppen in Westfalen. Verlag Marie Leidorf.",
+    "Taute, W. (1963). Funde der spätpaläolithischen 'Federmesser-Gruppen' aus dem Raum zwischen mittlerer Elbe und Weichsel. Berliner Jahrbuch für Vor- und Frühgeschichte 3: 62-111.",
+    "Street, M., Baales, M., Cziesla, E., et al. (2001). Final Paleolithic and Mesolithic research in reunified Germany.",
+    "Jöris, O., Street, M., & Terberger, T. (eds.) (various). RGZM Tagung Bd. 40: From the Atlantic to beyond the Bug River. Finding and Defining the Federmesser-Gruppen / Azilian. Propylaeum.",
+    "Rozoy, J.-G. (1998). The (Re-)Population of Northern France between 13,000 and 8000 BP. Quaternary International 49/50: 69-86.",
+    "Pettit, P. & White, M. (2012). The British Palaeolithic: Human Societies at the Edge of the Pleistocene World. Routledge."
+  ],
+  "recent_studies": [
+    "Riede, F. et al. (2024). A quantitative analysis of Final Palaeolithic/earliest Mesolithic cultural taxonomy and evolution in Europe. PMC10927100.",
+    "Hussain, S.T. et al. (2023). A pan-European dataset revealing variability in lithic technology, toolkits, and artefact shapes ~15-11 kya. PMC10484899.",
+    "Questioning the linear evolution of the Federmessergruppen/Late Azilian lithic assemblages (hal-05726362).",
+    "Zander, T. (2020). Thesis on Late Federmesser, Ahrensburgian, Epi-Ahrensburgian transitions. White Rose eTheses.",
+    "A closer look at an eroded dune landscape: first functional insights into the Federmessergruppen site of Lommel-Maatheide (2023). Peer Community Journal.",
+    "Technical Practices and Social Dynamics - Comparative Study of Havelte Group and Federmesser-Gruppen (2024). Academia.edu.",
+    "Bayesian radiocarbon models for the cultural transition during the Allerød in southern Scandinavia (2011, ongoing relevance).",
+    "Morphometric Analyses of Late Palaeolithic and Early Mesolithic Projectile Points from Central Germany (2025-2026).",
+    "Multiproxy Analyses of Stratigraphy and Palaeoenvironment of the Late Palaeolithic Grabow Floodplain Site (2022).",
+    "Finding and Defining the Federmesser-Gruppen / Azilian: Two Methods of Blade Production Among Arch-Backed Point Groups (2019-2020). Academia.edu/ResearchGate."
+  ],
+  "uncertain": [
+    "platform_preparation",
+    "core_preparation",
+    "faunal_associations",
+    "mobility_patterns",
+    "site_types",
+    "transitional_forms"
+  ]
+}

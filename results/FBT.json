@@ -1,0 +1,142 @@
+{
+  "time_range": "12,000-10,000 cal BP (Late Younger Dryas to Preboreal; ca. 12,500-10,500 cal BP per NGRIP chronology)",
+  "geographic_distribution": "Northern France (Paris Basin, Somme valley), Low Countries (Belgium, Netherlands, Luxembourg), Northern Germany (Westphalia, Rhineland, Schleswig-Holstein), Southern Scandinavia (Denmark, southern Sweden); extending to southern England and northern France. Core areas: Paris Basin to Somme valley (Belloisian/Long Blade), southwestern France to Paris Basin (Laborian/Epi-Laborian), Meuse basin and northern Netherlands (Epi-Ahrensburgian), Westphalia/Rhineland (Long Blade/Bruised Blade industries).",
+  "key_sites": [
+    "La Borie del Rey (Blanquefort-sur-Briolance, Lot-et-Garonne) - Laborian type site",
+    "La Guichaumerie (Écouflant, Maine-et-Loire) - Laborian/Final Azilian",
+    "Pont d'Ambon (Bourdeilles, Dordogne) - Laborian",
+    "Le Closeau (Rueil-Malmaison, Hauts-de-Seine) - Laborian",
+    "Belloy-sur-Somme (Somme) - Belloisian type site (La Plaisance locus)",
+    "Donnemarie-Dontilly (Seine-et-Marne) - Belloisian, extensively refitted assemblage",
+    "Hangest-sur-Somme (Somme) - Belloisian",
+    "Flixecourt (Somme) - Belloisian",
+    "Acquigny, Les Diguets (Eure) - Belloisian",
+    "Alizay (Normandy, Seine valley) - Belloisian, faunal remains (aurochs, reindeer)",
+    "Ercheu, Vieux-Moulin, Reuil-Malmaison, La Fosse - Bruised/Long Blade Technocomplex",
+    "Ruien \"Rosalinde\" (Scheldt valley, Belgium) - sealed YD knapping site, transitional",
+    "Remouchamps (Meuse basin, Belgium) - Epi-Ahrensburgian, cave site",
+    "Zonhoven-Kapelberg, Zonhoven-Molenheide (Belgium) - Epi-Ahrensburgian/Zonhoven points",
+    "Geldrop (Netherlands) - Ahrensburgian/Epi-Ahrensburgian",
+    "Oudehaske (Friesland), Gramsbergen (Overijssel) - Epi-Ahrensburgian (northern Netherlands)",
+    "Eersel-Panberg (Netherlands) - Epi-Ahrensburgian",
+    "Stellmoor (Ahrensburg tunnel valley, Schleswig-Holstein) - classic Ahrensburgian",
+    "Westerkappeln-Brennesch, Saerbeck-Sinningen, Wettringen, Lüdinghausen-Emkum II, Rheine-Altenrheine (Westphalia) - Long Blade industries",
+    "Übach-Palenberg, Dormagen-Nievenheim (Rhineland) - Long Blade/Bruised Blade",
+    "Blätterhöhle (Hagen, Westphalia) - Final Paleolithic with Laborian affinities",
+    "Avington (southern England) - Long Blade industries"
+  ],
+  "chronozone": "Younger Dryas (GS-1, ~12,900-11,700 cal BP) to Preboreal transition (~11,700-10,000 cal BP). Laborian spans late Allerød to early Preboreal; Belloisian/Long Blade concentrated at YD-Preboreal transition (~9600 cal BC / ~11,550 cal BP); Epi-Ahrensburgian late YD to early Preboreal.",
+  "diagnostic_armatures": [
+    "Malaurie points (straight-backed points with abruptly retouched/truncated base) - Laborian/Belloisian",
+    "Blanchères points (narrow backed bladelets with double truncation) - Epi-Laborian",
+    "Zonhoven points (simple microlithic points with oblique retouch, often basally retouched) - Epi-Ahrensburgian/Long Blade",
+    "Ahrensburgian tanged points (small tang) - early Ahrensburgian, rare in Belloisian",
+    "Obliquely truncated points (concave truncations) - Epi-Ahrensburgian/Belloisian",
+    "Bruised blades / lames mâchurées (heavy edge damage from use as chopping/battering tools) - Long Blade/Belloisian",
+    "Backed bladelets (straight-backed, curved-backed/Federmesser, partially backed, basally truncated) - Laborian/Epi-Laborian",
+    "Bitruncated trapezoids/rectangles - Epi-Laborian/southern FBT",
+    "Scalene triangles - Laborian/Epi-Laborian"
+  ],
+  "domestic_tools": [
+    "End scrapers (grattoirs) - dominant in domestic tool kits (up to 38% at La Guichaumerie)",
+    "Burins (including burin spalls, dihedral burins, burin-like cores)",
+    "Truncated blades (lames tronquées)",
+    "Retouched blades and bladelets",
+    "Borers/perçoirs",
+    "Notches and denticulates (some possibly post-depositional)",
+    "Combined tools (burin-scrapers)",
+    "Bruised blades (lames mâchurées) - dual function as heavy-duty tools and cores",
+    "Thumbnail scrapers (grattoirs miniatures) - Maglemosean-related contexts"
+  ],
+  "retouch_techniques": [
+    "Backed retouch (retouche à dos) for projectile points",
+    "Oblique truncation (troncature oblique) for Zonhoven points and Blanchères points",
+    "Abrupt basal retouch for Malaurie points",
+    "Ventral retouch on bladelets",
+    "Bifacial retouch (rare, on some tanged points)",
+    "Invasive scalar retouch on bruised blades",
+    "Microburin technique - generally absent in FBT (noted as absent in Benelux Ahrensburgian), but present in some Laborian contexts [uncertain]"
+  ],
+  "raw_material_economy": "High-quality siliceous raw materials preferred (Baltic flint, Meuse gravel flint, Rijckholt flint, Lousberg flint, Tertiary/Secondary flint from Paris Basin). Long-distance procurement up to 250 km documented for Laborian; Belloisian sites show raw material transport of 40-80 km (Meuse gravel, Rijckholt, Lousberg, Baltic erratic flint). Dormagen-Nievenheim shows spatially dispersed raw material spectrum indicating significant group mobility. Sites often located near flint sources (workshop/hunting camp dual function). Soft stone hammer percussion requires high-quality homogeneous flint.",
+  "core_technology": "Low convexity (flat) blade/bladelet cores with two opposite platforms (bipolar/bidirectional). Cores are broad, partially bipolar, exhaustively prepared. Core reduction strategies: unipolar initial phases transitioning to regularly bipolar for bladelet extraction; half-rotating dissymmetric progressions common in Belloisian; some facial exploitations on large flakes. Cores often abandoned with very flattened ultimate flaking faces. Serial production of long, regular, rectilinear blades from extensively worked cores.",
+  "blank_production": "Primary objective: flat, regular, standardized blades and bladelets with rectilinear profiles and low longitudinal/transversal convexity. Blades often long (up to extraordinary sizes in Long Blade/Bruised Blade industries). Bladelets produced from same cores during later reduction phases. High regularity and calibration of blanks (low standard deviation in width/thickness). Soft stone hammer percussion. Blanks used for both domestic tools (blades) and armatures (bladelets).",
+  "platform_preparation": [
+    "Facetted platforms (most common)",
+    "Plain platforms with careful scraping/smoothing of striking platform edge",
+    "Dihedral platforms (less common)",
+    "Linear/punctiform platforms",
+    "Platform abrasion before debitage",
+    "Crested blades (lames à crête) for core initialization"
+  ],
+  "core_preparation": [
+    "Crested blades (lames à crête) for initial convexity management",
+    "Core tablets (tablettes de nucléus) for platform rejuvenation",
+    "Overshoot blades (lames débordantes/éclats débordants) for convexity correction",
+    "Frequent lateral core repairs and flank preparation",
+    "Alternating two platforms for regular blank production",
+    "Preparation of striking platform edge by scraping/smoothing"
+  ],
+  "faunal_associations": [
+    "Reindeer (Rangifer tarandus) - dominant in northern Ahrensburgian/Epi-Ahrensburgian zones, seasonal migration hunting",
+    "Horse (Equus ferus/Equus caballus) - major prey in Laborian (Charente, Paris Basin) and Belloisian (Belloy-sur-Somme: 5 horses = 700 kg)",
+    "Aurochs (Bos primigenius) - Belloisian (Alizay, Belloy-sur-Somme), Ahrensburgian (Remouchamps)",
+    "Red deer (Cervus elaphus) - present in Ahrensburgian (Remouchamps) and Preboreal contexts",
+    "Giant deer (Megaceros) - rare, Ahrensburgian",
+    "Wild boar (Sus scrofa) - minor",
+    "Capra ibex, Felis silvestris - rare in Ahrensburgian cave sites"
+  ],
+  "mobility_patterns": "High logistical mobility with specialized task groups. Laborian: long-distance hunting expeditions (250 km raw material transport), seasonal residential base camps on plains (winter) and mountains (summer). Belloisian/Long Blade: sites near flint sources and hunting grounds, interpreted as specialized occupations with logistical blade export; aggregation sites (La Fosse) for social interaction. Epi-Ahrensburgian: seasonal reindeer hunting in lowlands (winter) and uplands (summer). General pattern: residential base camps + logistical hunting/knapping camps; territory size spans hundreds of km.",
+  "site_types": [
+    "Residential base camps / aggregation sites (La Fosse, Etiolles, Pincevent, Verberie - Magdalenian/Azilian analogs; La Fosse for YD-Preboreal)",
+    "Specialized knapping workshops / raw material acquisition sites (Donnemarie-Dontilly, Belloy-sur-Somme, Alizay - Belloisian)",
+    "Hunting camps / kill sites (Hangest-sur-Somme, Flixecourt - Belloisian; Stellmoor - Ahrensburgian)",
+    "Rockshelter/cave occupations (Remouchamps, La Borie del Rey, Blätterhöhle)",
+    "Open-air short-term knapping stations (Ruien \"Rosalinde\" - sealed YD knapping site)",
+    "Combined workshop/hunting sites with dual function (Belloisian sites near flint sources and game)"
+  ],
+  "preceding_culture": "Late Federmesser / Azilian (Curve-Backed Point groups) in northern France, Low Countries, Northern Germany; Bromme culture in southern Scandinavia; Late Magdalenian in southwestern France (Laborian area). Clear technological break: Federmesser/Azilian used hard hammer, produced short irregular blades from unprepared cores; FBT introduces soft hammer, prepared bipolar cores, flat regular blades.",
+  "following_culture": "Early Mesolithic: Maglemosean (Northern Germany, Southern Scandinavia, Low Countries), Sauveterrian (Western/Central France), Beuronian/Atzenhofer (Southern Germany). Transition marked by disappearance of tanged points (Ahrensburgian) and Malaurie/Blanchères points (Laborian), replacement by geometric microliths (trapezoids, triangles) and regular narrow bladelet production. Some Long Blade/Bruised Blade industries in Westphalia/Rhineland seen as initial Mesolithic stage.",
+  "transitional_forms": [
+    "Epi-Ahrensburgian: Ahrensburgian without tanged points, with Zonhoven points (Benelux, northern Germany)",
+    "Epi-Laborian: Late Laborian with Blanchères points, bitruncated trapezoids (SW France)",
+    "Belloisian/Long Blade Industries: transitional between Laborian and Epi-Ahrensburgian, mixed projectile types",
+    "Bruised Blade / Long Blade Technocomplex: specialized heavy blade production at YD-Preboreal transition",
+    "Pre-Mesolithic straight blade and bladelet industries (P2SBI) - earlier term for FBT",
+    "Maglemosean with residual FBT blade technology (early Preboreal)"
+  ],
+  "taxonomic_issues": "Major lumper vs. splitter debate. Naudinot et al. propose FBT as near-continental technocomplex encompassing Laborian, Belloisian, Long Blade Industries, Epi-Ahrensburgian, and possibly early Maglemosean. Others emphasize distinct regional cultures defined by armatures: Laborian (Malaurie/Blanchères points), Belloisian (long blades, bruised blades, mixed points), Epi-Ahrensburgian (Zonhoven points, no tangs), Ahrensburgian (tanged points). Chronological overlap and geographic intergradation blur boundaries. 'Epi-Ahrensburgian' validity debated - some see it as late Ahrensburgian phase, others as distinct. FBT definition based on technology (low convexity cores) vs. typology (armatures) creates conflicting taxonomies. Swiderian relationship unclear - sometimes included in FBT, sometimes separate Tanged Point Technocomplex.",
+  "primary_references": [
+    "Naudinot, N. & Jacquier, J. (2014). Socio-economic organization of Final Paleolithic societies: New perspectives from an aggregation site in Western France. Journal of Anthropological Archaeology 35: 177-189.",
+    "Valentin, B., Weber, M.-J. & Bodu, P. (2014). Initialisation and progression of the core reduction process at Donnemarie-Dontilly (Seine-et-Marne, France), site of the Belloisian tradition. Bulletin de la Société préhistorique française 111: 659-678.",
+    "Crombé, P. et al. (2014). A sealed flint knapping site from the Younger Dryas in the Scheldt valley (Belgium): Bridging the gap in human occupation at the Pleistocene-Holocene transition in W Europe. Journal of Archaeological Science 50: 420-439.",
+    "Langlais, M., Naudinot, N. & Peresani, M. (eds.) (2014). Les groupes culturels de la transition Pléistocène-Holocène entre Atlantique et Adriatique. Séances de la Société préhistorique française 3.",
+    "Valentin, B. (2008). Jalons pour une paléohistoire des derniers chasseurs. In: Le Tardiglaciaire en Europe du Nord-Ouest.",
+    "Barton, R.N.E. (1998). Long blade technology and the question of British Late Pleistocene/Early Holocene lithic assemblages. In: Le Tardiglaciaire en Europe du Nord-Ouest.",
+    "Fagnart, J.-P. (1997). Le Belloisien: définition et répartition. In: Le Tardiglaciaire en Europe du Nord-Ouest.",
+    "Naudinot, N. (2013). Les dernières sociétés du Tardiglaciaire dans l'Ouest de la France. PhD thesis, Université de Rennes 1.",
+    "Baales, M. et al. (2023). Western visitors at the Blätterhöhle (city of Hagen, southern Westphalia) during the Younger Dryas? PLOS ONE 18(5): e0284479.",
+    "Vermeersch, P.M. (2011). The human occupation of the Benelux during the Younger Dryas. Quaternary International 242: 267-276."
+  ],
+  "recent_studies": [
+    "Crombé, P. et al. (2024). Human response to the Younger Dryas along the southern North Sea basin, Northwest Europe. Scientific Reports 14: 18074.",
+    "Bémilli, C. et al. (2014-2016). New data for the late Glacial's fauna in the north of France: Alizay, Belloisian locus. CyberLeninka / INRAP reports.",
+    "Street, M. et al. (2017/2020). Archaeology across the Pleistocene-Holocene boundary in western Germany. CRC 806 proceedings / Préhistoire de l'Europe du Nord-Ouest Vol. 2.",
+    "Mevel, L., Weber, M.-J. & Berg-Hansen, I.M. (2019). Towards a reconstruction of the techno-economic variability of the Ahrensburgian in Schleswig-Holstein. XXVIIIe Congrès Préhistorique de France.",
+    "Bodu, P. et al. (2011). Where are the hunting camps? A discussion based on Lateglacial sites in the Paris Basin. Palethnologie.",
+    "Langlais, M. et al. (2019). Réévaluation du Laborien du sud-ouest français. Gallia Préhistoire.",
+    "Fat Cheung, C. et al. (2014). Distinctive Laborian occupations at Manirac and Gouërris. In: Langlais et al. 2014.",
+    "Riede, F. et al. (2018). Winter is coming: What happened in western European mountains between 12.9 and 12.6 ka cal. BP. Quaternary International.",
+    "Jacquier, J. & Naudinot, N. (2014-2015). Socio-economic organization and logistical mobility at the YD-Preboreal transition. JAA / Quaternary International.",
+    "Barton, R.N.E. et al. (2020). The transition from the Younger Dryas to the Pre-Boreal in southern Britain. In: Montoya et al. (eds.), Préhistoire de l'Europe du Nord-Ouest."
+  ],
+  "uncertain": [
+    "microburin technique presence/absence in Laborian",
+    "exact chronological boundaries of Belloisian vs. Long Blade Industries",
+    "whether Epi-Ahrensburgian is a valid taxonomic unit or late Ahrensburgian phase",
+    "precise geographic limits of Laborian vs. Azilian in southwestern France",
+    "faunal associations for many Belloisian sites (poor preservation)",
+    "site function interpretation for Belloisian (workshop vs. hunting camp vs. residential)",
+    "taxonomic status of Swiderian relative to FBT",
+    "exact timing of technological transition from Federmesser to FBT in different regions"
+  ]
+}

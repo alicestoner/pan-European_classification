@@ -1,0 +1,137 @@
+{
+  "time_range": "13,000-11,800 cal BP (c. 14,950-13,700 cal BP with ultrafiltration AMS dating)",
+  "geographic_distribution": "Britain (England, Wales, possible Scotland). Core concentrations in the Mendip Hills (Somerset), Creswell Crags (Nottinghamshire/Derbyshire border), Devon caves, and open-air sites in southern England (Surrey, Leicestershire, Nottinghamshire). Sites follow upland margins and major river valleys (Trent, Severn, Thames, Avon).",
+  "key_sites": [
+    "Creswell Crags (Mother Grundy's Parlour, Robin Hood Cave, Pin Hole Cave) - type site",
+    "Gough's Cave (Cheddar Gorge, Somerset) - largest lithic assemblage",
+    "Sun Hole (Cheddar Gorge, Somerset)",
+    "Kent's Cavern (Devon)",
+    "Three Holes Cave (Devon)",
+    "Soldier's Hole (Somerset)",
+    "Aveline's Hole (Somerset)",
+    "Bradgate Park (Leicestershire) - open-air site",
+    "Guildford Fire Station (Surrey) - open-air site",
+    "Wey Manor Farm (Surrey) - open-air site",
+    "Farndon Fields (Nottinghamshire) - open-air site",
+    "King Arthur's Cave (Herefordshire)",
+    "Hengistbury Head (Dorset)"
+  ],
+  "chronozone": "Late Glacial (Windermere) Interstadial, Greenland Interstadial GI-1e (Bølling), early Allerød",
+  "diagnostic_armatures": [
+    "Trapezoidal backed blades (Cheddar points) - bi-truncated, backed on shorter margin",
+    "Creswell points - angle-backed, single truncation forms",
+    "Shouldered points - grading into trapezoidal forms",
+    "Curve-backed bi-points (transitional to Federmesser/Azilian)",
+    "Backed bladelets (less common)"
+  ],
+  "domestic_tools": [
+    "End-scrapers (simple, short, double; often on long straight blades with lateral retouch)",
+    "Burins (dihedral, truncation types; on blades; some with rasante retouch)",
+    "Piercers/borers (becs, long axial Langbohrer types, asymmetric offset Zinken types)",
+    "Truncated blades with heavily worn/rounded ends (lames tronquées et usées)",
+    "Splintered pieces (pièces esquillées)",
+    "Blades with invasive stepped/scaled rasante retouch (lames à retouche rasante)",
+    "Core scrapers",
+    "Awls",
+    "Bone/antler/ivory artefacts (bâtons percés, biserial harpoons, engraved bones)"
+  ],
+  "retouch_techniques": [
+    "Abrupt backing (direct and inverse) on projectile points",
+    "En éperon platform preparation (diagnostic)",
+    "Platform edge faceting (high incidence, ~54%)",
+    "Core tablet removal for platform rejuvenation",
+    "Invasive stepped/scaled rasante retouch on blades",
+    "Krukowski microburin technique (for backed tool manufacture)",
+    "Scalar edge retouch",
+    "Soft stone and soft organic (antler) percussion"
+  ],
+  "raw_material_economy": "High-quality flint procured from distant sources (up to 100+ km). Prepared cores and blades transported to sites rather than raw nodules. Key sources: Cretaceous chalk flint from southern England (Salisbury Plain, South Downs), East Anglian flint (Norfolk/Suffolk/Cambridgeshire), and local gravel flint. Long-distance transport evidenced at cave sites (Gough's Cave, Kent's Cavern) where exotic flint dominates. Open-air sites (Guildford, Bradgate Park) show more local procurement but still with prepared core technology.",
+  "core_technology": "Primarily single-platform and preferential platform blade cores with careful platform preparation (en éperon technique, faceting). Opposed platform cores also well-attested (Farndon Fields, Gough's Cave, Bradgate Park, Guildford Fire Station), producing straight-profile blades. Core preparation via crested blades and core tablets. Bladelet production appears as byproduct of core maintenance rather than dedicated bladelet cores.",
+  "blank_production": "Regular blades and bladelets with unidirectional scar patterns. Blades: small to medium-sized, straight to slightly curved profiles. Bladelets: <12 mm width, often byproducts. High proportion of faceted/dihedral butts (25-54%), many en éperon-related. Soft stone percussion dominant (72% at Guildford), soft organic (antler) percussion for larger blades. Platform abrasion common (59% at Guildford).",
+  "platform_preparation": [
+    "En éperon technique (spur isolation - diagnostic for Creswellian in Britain)",
+    "Platform edge faceting (plain, faceted, dihedral)",
+    "Platform abrasion",
+    "Core tablet removal"
+  ],
+  "core_preparation": [
+    "Crested blades (core face preparation)",
+    "Core tablets (platform rejuvenation)",
+    "Overshoot blades (less documented)"
+  ],
+  "faunal_associations": [
+    "Wild horse (Equus ferus) - primary prey",
+    "Red deer (Cervus elaphus) - primary prey",
+    "Arctic hare",
+    "Bovids (wild cow/bison)",
+    "Reindeer (Rangifer tarandus) - notably scarce/absent in early Creswellian, more common later",
+    "Woolly rhinoceros (Coelodonta antiquitatis)",
+    "Giant deer (Megaloceros giganteus)",
+    "Mammoth",
+    "Saiga antelope",
+    "Brown bear, lynx, Arctic fox (occasional)",
+    "Domesticated dog (Gough's Cave, Sun Hole)"
+  ],
+  "mobility_patterns": "High residential and logistical mobility across Britain and to continental Europe. River networks (Trent, Severn, Thames, Avon) served as movement corridors. Long-distance transport of prepared flint cores/blades (100+ km). Seasonal exploitation of upland margins. Strategic hunting locations at gorge mouths and river confluences. Evidence for domesticated dogs facilitating transport/hunting. Connection to continental Europe via exposed North Sea Basin during GI-1e (sea levels 60-80 m lower).",
+  "site_types": [
+    "Cave/rockshelter occupations (base camps, aggregation sites) - Creswell Crags, Gough's Cave, Kent's Cavern",
+    "Open-air hunting stands/ambush sites - Bradgate Park, Farndon Fields",
+    "Open-air residential/knapping camps - Guildford Fire Station, Wey Manor Farm",
+    "Raw material extraction/processing (less directly evidenced)",
+    "Kill/butchery sites (inferred from cut-marked bone)"
+  ],
+  "preceding_culture": "No clear preceding culture in Britain (Last Glacial Maximum hiatus). Possible parallels with Late Magdalenian (Paris Basin, Belgian Ardennes) and Hamburgian (Havelte Group) on continent, but no unambiguous evidence in Britain. Earliest Creswellian post-dates continental Late Magdalenian by ~500 calendar years.",
+  "following_culture": "Federmessergruppen / Azilian (Final Upper Palaeolithic) - characterized by curve-backed points, penknife points, simpler platform preparation, opposed platform cores. Transition c. 12,000-11,800 BP (Allerød).",
+  "transitional_forms": [
+    "Curve-backed bi-points in late Creswellian assemblages (Wey Manor Farm, Guildford Fire Station, Farndon Fields) - transitional to Federmesser",
+    "Shouldered points grading into trapezoidal forms",
+    "Creswell points (angle-backed) occurring in both Creswellian and Federmesser",
+    "Blades with invasive rasante retouch (Early Azilian trait appearing in late Creswellian)"
+  ],
+  "taxonomic_issues": "Debate over whether 'Creswellian' should be retained or replaced by 'British Late Magdalenian' (Pettitt 2008; Pettitt & Jacobi 2009). Garrod (1926) originally defined it as a 'semi-independent facies of the Magdalenian'. Jacobi (1991) refined it as the earliest LUP tradition. Some argue for abandonment due to mixing of traditions at Creswell Crags (Garrod's original 'Creswellian' spanned 3000 years). Continental correlations problematic: type fossils found in mainland assemblages but no exact parallels. Splitter vs. lumper debate: separate British taxon vs. regional Magdalenian variant. Hamburgian connections also debated (Havelte Group shouldered points, Zinken).",
+  "primary_references": [
+    "Garrod, D.A.E. 1926. The Upper Palaeolithic of Britain. Clarendon Press, Oxford. (Original definition)",
+    "Jacobi, R.M. 1991. The Creswellian in Britain. In Barton, N. et al. (eds) The Late Glacial in NW Europe. CBA Research Report 77.",
+    "Jacobi, R.M. & Roberts, A. 1994. The Creswellian. In Walker, M. (ed.) The Quaternary of the Midlands. Quaternary Research Association.",
+    "Barton, R.N.E. & Roberts, A. 1996. Reviewing the British Late Upper Palaeolithic. Journal of Quaternary Science 11: 387-396.",
+    "Barton, N., Jacobi, R., et al. 2003. Re-colonisation of Britain during the Late Glacial. Journal of Quaternary Science 18: 613-627.",
+    "Jacobi, R.M. 2004. The Late Upper Palaeolithic lithic collections from Gough's Cave. Proceedings of the University of Bristol Spelaeological Society 23(2): 43-74.",
+    "Jacobi, R.M. & Higham, T.F.G. 2011. The Later Upper Palaeolithic re-colonisation of Britain. In Ashton, N. et al. (eds) The Ancient Human Occupation of Britain. Elsevier.",
+    "Barton, R.N.E. 2010. Regional and chronological patterns in lithic raw material behaviour. Lithics 31: 33-43.",
+    "Cooper, L.P. 2012. An open-air Creswellian site at Bradgate Park. Lithics 33: 30-39.",
+    "Roberts, A. et al. 2026. Guildford Fire Station and new insights into the Late Upper Palaeolithic Creswellian. Proceedings of the Prehistoric Society 92: 1-48."
+  ],
+  "recent_studies": [
+    "Roberts, A., Hayden, C., Tomasso, S., Rots, V., Cooper, L. & Barton, N. 2026. Guildford Fire Station and new Insights into the Late Upper Palaeolithic Creswellian. Proceedings of the Prehistoric Society 92.",
+    "Barton, N., Roberts, A. et al. 2024. Guildford Fire Station: excavation of a Late Upper Palaeolithic campsite. Oxford Archaeology Monograph 37.",
+    "Garton, D., Barton, N. & Bateman, M.D. 2020. Farndon Fields, Newark: Windermere Interstadial deposits. Archaeological Journal.",
+    "Stevens, R. et al. 2023. Ultrafiltration AMS dating of Creswellian sites. Journal of Archaeological Science.",
+    "Marsh, H. et al. 2026. Genomic analysis of Gough's Cave dog. Nature Communications.",
+    "Cooper, L.P. & Harvey, D. 2014. Bradgate Park post-excavation studies. Ice Age Journeys Project.",
+    "Harding, P. et al. 2014. Farndon Fields evaluation. Trent & Peak Archaeology.",
+    "Kotthaus, L. 2022. Farndon Fields reassessment. University of Nottingham PhD thesis."
+  ],
+  "uncertain": [
+    "time_range",
+    "geographic_distribution",
+    "key_sites",
+    "chronozone",
+    "diagnostic_armatures",
+    "domestic_tools",
+    "retouch_techniques",
+    "raw_material_economy",
+    "core_technology",
+    "blank_production",
+    "platform_preparation",
+    "core_preparation",
+    "faunal_associations",
+    "mobility_patterns",
+    "site_types",
+    "preceding_culture",
+    "following_culture",
+    "transitional_forms",
+    "taxonomic_issues",
+    "primary_references",
+    "recent_studies"
+  ]
+}

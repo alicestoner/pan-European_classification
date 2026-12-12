@@ -1,0 +1,121 @@
+{
+  "time_range": "~14,700-13,100 cal BP (Bølling/Meiendorf GI-1e, extending into Older Dryas GI-1d and early Allerød GI-1c)",
+  "geographic_distribution": "Core area: Northern Germany (Schleswig-Holstein, Lower Saxony), Denmark (Jutland), Southern Scandinavia (Skåne, Sweden), Western Poland (Greater Poland), Netherlands (Veluwe ice-pushed ridges). Peripheral: Lithuania (disputed, 5 sites), Britain/Scotland (Howburn Farm, as Havelte-phase), Doggerland (North Sea plain). Northern limit: Pomeranian ice margin.",
+  "key_sites": [
+    "Meiendorf (type site, Ahrensburg tunnel valley, Germany)",
+    "Stellmoor (Ahrensburg tunnel valley, Germany)",
+    "Poggenwisch (Germany)",
+    "Teltwisch 1 (Germany)",
+    "Jels 1, 2, 3 (Denmark, southern Jutland)",
+    "Slotseng (Denmark, southern Jutland)",
+    "Havelte (Netherlands, type site for Havelte phase)",
+    "Ahrenshöft LA 58, LA 73 (Germany)",
+    "Krogsbølle (Denmark)",
+    "Howburn Farm (Scotland, only Hamburgian site in Britain)",
+    "Mirkowice 33 (Poland, western Greater Poland)",
+    "Myszęcin (Poland, western Greater Poland, large aggregation site)",
+    "Olbrachcice (Poland)",
+    "Liny, Kragola (Poland)",
+    "Epse-Olthof (Netherlands, Veluwe)",
+    "Kašėtos collection, Varėnė-2, Ežerynas, Margiai, Maksimonys-1 (Lithuania, disputed attribution)"
+  ],
+  "chronozone": "Bølling/Meiendorf (Greenland Interstadial GI-1e, ~14,700-14,100 cal BP); some dates extend into Older Dryas (GI-1d) and early Allerød (GI-1c)",
+  "diagnostic_armatures": [
+    "Classic Hamburgian asymmetric single-shouldered points (Kerbspitzen/shouldered points)",
+    "Havelte tanged points (tanged shouldered points, later phase)",
+    "Zinken / curve-beaked tools (characteristic grooving/chiseling tools)",
+    "Combined tools with tanged ends"
+  ],
+  "domestic_tools": [
+    "End-scrapers on blades (often with lateral retouch)",
+    "Burins (frequently dihedral, also on truncations, double burins)",
+    "Combined tools (high frequency: scraper-burin, scraper-perforator, Zinken-bec, arrowhead-scraper combinations)",
+    "Becs / perforators",
+    "Truncated pieces",
+    "Kratzer (heavy scrapers)",
+    "Schräge Klingen (obliquely retouched blades)",
+    "Zinken/perforator combination tools"
+  ],
+  "retouch_techniques": [
+    "En éperon platform preparation (finely faceted with central spur)",
+    "Soft direct percussion (organic/mineral hammer)",
+    "Microburin technique (for armature production)",
+    "Ventral retouch on projectile points",
+    "Bifacial retouch on Zinken",
+    "Scalar/abrupt retouch on shoulders and tangs"
+  ],
+  "raw_material_economy": "Long-distance transport of high-quality flint over 250+ km (red Heligoland flint from North Sea island, transported as nodules/cores). Local Baltic erratic flint used in Poland and Denmark. Doggerland/Yorkshire flint in Scotland. Core transport between encampments documented. Evidence for on-spot core reduction and tool manufacture/maintenance. Raw material quality hierarchy: imported high-quality flint for formal tools, local material for expedient production.",
+  "core_technology": "Single-faced opposed-platform (dual-platform) blade cores with single production surface. Regular bidirectional exploitation (alternating platforms) and preferential bidirectional (one main platform, second for control). Unidirectional reduction and reduction with platform shortening also present. Cores heavily reduced, frequently rejuvenated via core tablets and platform rejuvenation flakes. Crested blades used for core initialization and maintenance.",
+  "blank_production": "Broad, slightly curved blades struck by soft direct percussion. En éperon blades/flakes with punctiform butts and lip formation. Bladelets produced in later stages. Crested blades (unifacial, bifacial, secondary, partial) for core preparation. Blades typically 20-60 mm wide, lengths rarely exceeding 60 mm for point blanks. High degree of core preparation and maintenance.",
+  "platform_preparation": [
+    "En éperon (finely faceted with central spur/éperon)",
+    "Plain",
+    "Faceted",
+    "Dihedral"
+  ],
+  "core_preparation": [
+    "Crested blades (unifacial, bifacial, secondary unifacial, secondary bifacial, partial)",
+    "Core tablets / platform rejuvenation flakes",
+    "Frontal crested blade for striking face opening",
+    "Limited side and back preparation"
+  ],
+  "faunal_associations": [
+    "Reindeer (Rangifer tarandus) - dominant, specialized hunting",
+    "Horse",
+    "Elk/moose (Alces alces)",
+    "Small game (limited evidence)",
+    "Aquatic resources (Poland, limited organic preservation)",
+    "Plant resources (Poland, limited evidence)"
+  ],
+  "mobility_patterns": "High residential mobility tracking reindeer migrations across North European Plain. Dualistic settlement model: seasonal aggregation (large encampments like Myszęcin) and dispersal (small hunting camps). Long-distance raw material procurement (250+ km for Heligoland flint). Logistical mobility to raw material sources. Sites positioned at reindeer migration bottlenecks (tunnel valleys, lake margins). Autumn/winter occupations at kill/butchery sites. Pioneer colonization from southwest following retreating ice.",
+  "site_types": [
+    "Seasonal hunting camps (summer/autumn reindeer interception)",
+    "Kill/butchery sites (Meiendorf, Stellmoor at lake margins)",
+    "Large aggregation encampments (Myszęcin - seasonal gatherings)",
+    "Workshops/knapping spots (isolated nodule processing)",
+    "Short-term occupations (Epse-Olthof, Jels 3)",
+    "Raw material extraction/processing sites"
+  ],
+  "preceding_culture": "Late Magdalenian (Northwest Magdalenian) - clear technological and typological affinities; colonization trajectory from southwest (Paris Basin/Northern France) during GI-1e warming",
+  "following_culture": "Federmessergruppen (Arch-backed Point Technocomplex) during Allerød (GI-1a-c); Brommean in circum-Baltic zone; Ahrensburgian during Younger Dryas (GS-1)",
+  "transitional_forms": [
+    "Classic Hamburgian to Havelte phase transition (projectile point shift: shouldered -> tanged)",
+    "Hamburgian-Creswellian relationship in Britain/Doggerland (closely related but independent entities)",
+    "Possible Hamburgian-Federmesser overlap/contact in Netherlands/Germany",
+    "Kamienna variant in Poland (transitional to Federmesser/Brommean)"
+  ],
+  "taxonomic_issues": "Division into two phases based solely on projectile points: earlier 'classic' Hamburgian (SE, asymmetric shouldered points) and later 'Havelte' phase (NW, tanged points). Remainder of lithic/organic technology highly standardized across phases. Lithuanian material disputed: some attribute to Hamburgian (classic and Havelte), others to younger Grensk techno-complex. Creswellian in Britain considered independent but closely related Magdalenian offshoot. Kamienna variant in Poland shows Hamburgian affinities but distinct. Debate over whether Hamburgian represents cultural extinction or transformation into Federmesser at end of GI-1e.",
+  "primary_references": [
+    "Rust, A. 1937. Die alt- und mittelsteinzeitlichen Funde von Meiendorf und Stellmoor. Offa 2: 5-116 (type site excavations)",
+    "Weber, M.-J. 2012. Re-evaluating the Hamburgian-Magdalenian Relationship. Monograph (lithic technology)",
+    "Grimm, S.B. & Weber, M.-J. 2008. The chronological framework of the Hamburgian. Quartär 55: 17-40",
+    "Riede, F. 2014. The resettlement of northern Europe. In: The Oxford Handbook of the Archaeology and Anthropology of Hunter-Gatherers",
+    "Holm, J. & Rieck, F. 1992. Settlements of the Hamburgian and Federmesser Cultures at Slotseng. Jutland Archaeological Society",
+    "Ballin, T.B. et al. 2018. Howburn Farm and the Scottish Hamburgian. Archaeology Reports Online",
+    "Madsen, B. 1992. Jels 1 and 2. Two Hamburgian sites in South Jutland. Acta Archaeologica 63"
+  ],
+  "recent_studies": [
+    "Riede, F. et al. 2022. Jels 3, a New Late Palaeolithic Open-Air Site in Denmark. Journal of Field Archaeology 47(6)",
+    "Mugaj, J. 2021. Seasonal Aggregation Site in Late Paleolithic – Intrasite Analysis of Large Hamburgian Encampment in Myszęcin. Lithic Technology 47(2)",
+    "Mugaj, J. 2016/2020. Lithic technology and spatial structures at Mirkowice (refitting analysis). Sprawozdania Archeologiczne / IAE PAN monograph",
+    "Ballin, T.B. et al. 2018. Howburn Farm lithic assemblage. Scottish Archaeological Research Framework",
+    "Vandendriessche, H. et al. 2023. Pan-European dataset revealing variability in lithic technology ~15-11 kya. Scientific Data 10:593",
+    "Riede, F. et al. 2024. Quantitative analysis of Final Palaeolithic cultural taxonomy and evolution in Europe. PNAS/Journal",
+    "Wild, M. 2020. Hamburgian antler technology and socio-economic behaviour. PhD thesis / DFG project",
+    "Pedersen, J.B., Maier, A. & Riede, F. 2018. Punctuated model for colonisation of Late Glacial margins. Quartär 65",
+    "Kabaciński, J. et al. in prep. Toward comprehensive reconstruction of activities at Mirkowice. UISPP proceedings"
+  ],
+  "uncertain": [
+    "time_range",
+    "geographic_distribution",
+    "key_sites",
+    "chronozone",
+    "faunal_associations",
+    "mobility_patterns",
+    "site_types",
+    "preceding_culture",
+    "following_culture",
+    "transitional_forms",
+    "taxonomic_issues"
+  ]
+}
